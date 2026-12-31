@@ -49,10 +49,10 @@ export interface SettingsApiResponse {
 export const DEFAULT_APP_LINKS = {
   appStore:
     process.env.NEXT_PUBLIC_APP_STORE_URL ||
-    "https://apps.apple.com/app/rizipt/id123456789",
+    "https://apps.apple.com/us/app/rizipt-app/id6841832983",
   playStore:
     process.env.NEXT_PUBLIC_PLAY_STORE_URL ||
-    "https://play.google.com/store/apps/details?id=com.rizipt.app",
+    "https://play.google.com/store/apps/details?id=com.reziptreceipt.app",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL || "https://rizipt.com",
 };
